@@ -1,0 +1,37 @@
+<div id="ui-panel">
+  <h2>مدیریت پایانه کانتینری</h2>
+  
+  <div class="control-group">
+    <label for="excel-upload">آپلود فایل اکسل (SHIPPER, Position, ContainerNo):</label>
+    <input type="file" id="excel-upload" accept=".xlsx, .xls, .csv" />
+  </div>
+
+  <div class="control-group">
+    <label for="search-input">جستجوی شماره کانتینر:</label>
+    <div class="search-row">
+      <input type="text" id="search-input" placeholder="مثال: APHU624393-5" />
+      <button id="search-btn">یافتن</button>
+    </div>
+    <div id="search-status">در حال بارگذاری موتور سه‌بعدی...</div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><span class="dot yellow"></span>پتروشیمی مهاباد (زرد)</div>
+    <div class="legend-item"><span class="dot green"></span>پلیمر کرمانشاه (سبز)</div>
+    <div class="legend-item"><span class="dot blue"></span>پتروشیمی لرستان (آبی)</div>
+    <div class="legend-item"><span class="dot purple"></span>پتروشیمی کردستان (بنفش)</div>
+    <div class="legend-item"><span class="dot white"></span>پتروشیمی میاندوآب (سفید)</div>
+  </div>
+
+  <div class="instructions">
+    <strong>راهنمای حرکت با کیبورد:</strong>
+    <ul>
+      <li><b>W / S</b> یا <b>↑ / ↓</b>: جلو / عقب</li>
+      <li><b>A / D</b> یا <b>← / →</b>: چپ / راست</li>
+      <li><b>Q / E</b>: ارتفاع و زوم (پایین / بالا)</li>
+      <li><b>ماوس:</b> چرخش و زوم آزاد</li>
+    </ul>
+  </div>
+</div>
+
+<div id="canvas-container"></div>
